@@ -1,0 +1,27 @@
+# Backend
+backend/node_modules/
+backend/.env
+backend/uploads/
+
+# Frontend
+frontend/.dart_tool/
+frontend/.flutter-plugins
+frontend/.flutter-plugins-dependencies
+frontend/.metadata
+frontend/build/
+frontend/windows/flutter/ephemeral/
+frontend/ios/Flutter/Generated.xcconfig
+frontend/ios/Flutter/flutter_export_environment.sh
+frontend/ios/Flutter/App.framework
+frontend/ios/Flutter/App.podspec
+frontend/android/local.properties
+frontend/android/app/src/main/res/
+frontend/pubspec.lock
+
+# IDEs
+.idea/
+.vscode/
+*.iml
+*.swp
+*.bak
+.DS_Store
